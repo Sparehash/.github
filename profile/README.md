@@ -17,7 +17,7 @@
 | TypeScript SDK | [`npm install @sparehash/sdk`](https://www.npmjs.com/package/@sparehash/sdk) | [sparehash-js](https://github.com/Sparehash/sparehash-js) |
 | Python SDK | [`pip install sparehash`](https://pypi.org/project/sparehash/) | [sparehash-python](https://github.com/Sparehash/sparehash-python) |
 | MCP server | [`npx -y @sparehash/mcp`](https://www.npmjs.com/package/@sparehash/mcp) | [sparehash-mcp](https://github.com/Sparehash/sparehash-mcp) |
-| Headless CLI | [Releases](https://github.com/Sparehash/sparehash-cli/releases/latest) · [`ghcr.io/sparehash/sparehash-cli`](https://github.com/orgs/Sparehash/packages/container/package/sparehash-cli) | [sparehash-cli](https://github.com/Sparehash/sparehash-cli) |
+| Headless CLI | [`npm i -g @sparehash/cli`](https://www.npmjs.com/package/@sparehash/cli) · [`pipx install sparehash-cli`](https://pypi.org/project/sparehash-cli/) · [Releases](https://github.com/Sparehash/sparehash-cli/releases/latest) · [Docker](https://github.com/orgs/Sparehash/packages/container/package/sparehash-cli) | [sparehash-cli](https://github.com/Sparehash/sparehash-cli) |
 
 Docs: <https://sparehash.com/docs>
 
